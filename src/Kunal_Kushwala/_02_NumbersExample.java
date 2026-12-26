@@ -1,17 +1,13 @@
 package Kunal_Kushwala;
-//take a number and print it
-//print number from 1 to 5
+//take a number n
+//print number from 1 to n
 
 import java.util.Scanner;
 
 public class _02_NumbersExample {
     static void main() {
         Scanner sc = new Scanner(System.in);
-        numbers(sc.nextInt());
-    }
-    static void numbers(int n){
-        System.out.println(n);
-        series(5);
+        series(sc.nextInt());
     }
     static void series(int n){
         if(n==0){
