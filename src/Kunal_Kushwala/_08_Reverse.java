@@ -18,7 +18,7 @@ public class _08_Reverse {
     }
     static int sum = 0;
     static void reverse(int n){
-        if (n%10 == 0)  return;
+        if (n == 0)  return;
         sum = sum*10 + n%10;
         reverse(n/10);
     }
